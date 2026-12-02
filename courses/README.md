@@ -20,7 +20,7 @@
 | 专业基础课 | [模拟电子技术](%E4%B8%93%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%A8%A1%E6%8B%9F%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF/README.md) | 21 份资料 |
 | 公共基础课 | [大学物理](%E5%85%AC%E5%85%B1%E5%9F%BA%E7%A1%80%E8%AF%BE/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/README.md) | 12 份资料 |
 | 专业基础课 | [信号与系统](%E4%B8%93%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AF%BE/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/README.md) | 21 份资料 |
-| 专业课 | [工业机器人](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E5%B7%A5%E4%B8%9A%E6%9C%BA%E5%99%A8%E4%BA%BA/README.md) | 2 份资料 |
+| 专业课 | [工业机器人](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E5%B7%A5%E4%B8%9A%E6%9C%BA%E5%99%A8%E4%BA%BA/README.md) | 5 份资料 |
 | 专业基础课 | [数字电子技术](%E4%B8%93%E4%B8%9A%E5%9F%BA%E7%A1%80%E8%AF%BE/%E6%95%B0%E5%AD%97%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF/README.md) | 17 份资料 |
 | 专业课 | [机器视觉](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E6%9C%BA%E5%99%A8%E8%A7%86%E8%A7%89/README.md) | 8 份资料 |
 | 专业课 | [STM32](%E4%B8%93%E4%B8%9A%E8%AF%BE/STM32/README.md) | 11 份资料 |
